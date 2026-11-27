@@ -9,7 +9,7 @@ A static, responsive PI discussion draft. The model is to identify clinical rese
 - `challenges.html`: illustrated catalogue, accessible expandable briefs and data-readiness filters. Includes two new assay concepts and expands overlapping existing tasks.
 - `vaccines.html`: the single canonical cancer vaccine epitope family, cancer-type options, prior-art comparison and a proposed evaluation specification.
 - `resources.html`: candidate data resources, possible partner support, data protection and research sources.
-- `precedents.html`: seven source-linked event comparisons, nine opening-deck example mappings, and explicit duplicate/overlap decisions.
+- `precedents.html`: eight source-linked initiative comparisons, nine opening-deck example mappings, and explicit duplicate/overlap decisions. AURORA is identified as a research programme, not an open hackathon.
 - `propose.html`: researcher-friendly form that prepares, copies and downloads a local draft.
 
 ## Preview and edit
@@ -36,6 +36,15 @@ The original Oxford and CRUK logos were extracted unchanged to local `assets/bra
 The supplied opening deck was read from the saved 25-slide HTML outside this repository. Its raw files, photographs and third-party assets are not republished. The public artifact was access-blocked, so the local copy supplied by the user was used to verify the examples.
 
 The review maps Binder-Sieve, Synapse-Switch and Trust-Curve into the existing binding brief; Fail-Forward into harmonisation; hardware prompts into one assay-prototyping concept; and four omics examples into alternative work packages within one functional-omics concept. The vaccine family already existed and is refined, not duplicated. TESLA, IMMREP25, CASP–DREAM TAP, Adaptyv, GEM and Anti–PD-1 DREAM provide explicit precedents or adjacent tasks. This is a targeted landscape comparison, not an exhaustive novelty or patent search.
+
+## Research decision format
+
+The programme includes an optional evidence-to-experiment sprint inside an existing challenge. It asks for a bounded PI-defined decision, traceable evidence and alternatives, expert selection of a feasible test, and a record of what any experimental result changes. Proposed evaluation includes a manual or existing-tool baseline, evidence accuracy, feasibility and expert time, alongside the underlying challenge’s independent scientific endpoint.
+
+One operating-model influence is the Cancer Grand Challenges AURORA announcement:
+https://www.cancergrandchallenges.org/news/aurora-brings-human-ai-collaboration-to-cancer-grand-challenges
+
+The site uses original wording and a small community challenge format. Its changes do not reproduce AURORA’s three named research projects, branding, funding model or technology stack, or represent any collaboration with AURORA. The vaccine and binding pages show optional applications rather than additional duplicated challenges. The source announcement is described as a plan for evaluation, not evidence that the approach has already succeeded.
 
 ## Status and collection
 

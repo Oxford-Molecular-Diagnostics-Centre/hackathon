@@ -100,3 +100,7 @@ body[data-page='challenges.html'] .ch .label { font-size: .67rem; }
 }
 @media(prefers-reduced-motion:reduce) { .route-cards>a { transition: none; } }
 @media print { .nav-toggle,.site-nav,.footer-links,.cta { display: none!important; }.page-intro { padding-block: 20px; }.page-intro h1 { font-size: 28pt; }.event-card,.comparison-grid article,.ch { break-inside: avoid; }.event-list,.comparison-grid,.route-cards { display: block; }.event-card,.comparison-grid article { margin-bottom: 15px; }.review-table { min-width: 0; }.context-details>section,.brief-details>.brief-body,.flagship-disclosure>.flagship { display: block; }.page-intro,.programme-ribbon { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+/* A bounded research decision format within the existing programme. */
+.decision-sprint .clinical-loop { margin-top: 0; margin-bottom: 30px; }
+.decision-sprint .comparison-grid { align-items: stretch; }
+.decision-sprint .comparison-grid p { margin-bottom: 0; }

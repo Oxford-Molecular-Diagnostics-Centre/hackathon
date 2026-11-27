@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-16",
+  "reviewed": "2026-11-26",
   "scope": "Targeted comparison of published briefs and selected papers, not an exhaustive novelty or patent search. Events are external precedents, not Oxford partners. Interpretations and Oxford adaptations are proposals.",
   "unverified": [],
   "events": [
@@ -86,6 +86,18 @@
       "overlap": "Direct precedent for our existing immunotherapy-response example; the general question is already established.",
       "decision": "Retain the current brief, requiring a defined cancer setting, independent evidence and a clearly justified extension rather than duplicating this benchmark.",
       "target": "challenges.html#immuno"
+    },
+    {
+      "id": "aurora",
+      "name": "Cancer Grand Challenges: Project AURORA",
+      "format": "Research collaboration programme · not an open hackathon",
+      "status": "Programme announcement published 6 November 2026; reviewed 26 November. Describes planned evaluation, not demonstrated outcomes.",
+      "url": "https://www.cancergrandchallenges.org/news/aurora-brings-human-ai-collaboration-to-cancer-grand-challenges",
+      "requested": "Explore AI assistance for assembling evidence, developing hypotheses and choosing experiments in established research teams, with researchers directing the work.",
+      "outputs": "The programme plans to examine scientific usefulness and how recommendations change with experimental evidence.",
+      "overlap": "The working approach fits our clinical-owner model and existing vaccine and validation briefs. It does not require another duplicated topic.",
+      "decision": "Adapt one small, optional evidence-to-experiment sprint: a decision record, a resource-limited test and a baseline comparison. Use original wording; do not reproduce its named research projects, branding or scale.",
+      "target": "programme.html#decision-sprint"
     }
   ],
   "supplied_deck": {
@@ -141,5 +153,6 @@
         "decision": "Alternative work package in the same functional-omics challenge."
       }
     ]
-  }
+  },
+  "initial_review": "2026-11-16"
 }
