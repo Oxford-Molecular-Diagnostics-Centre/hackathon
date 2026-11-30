@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="760" viewBox="0 0 560 760" fill="none">
+<rect width="560" height="760" fill="#f1f5f9"/>
+<g fill="#fff" stroke="#b8cbdc" stroke-width="2"><rect x="70" y="40" width="420" height="110"/><rect x="70" y="205" width="420" height="110"/><rect x="20" y="380" width="248" height="128"/><rect x="292" y="380" width="248" height="128"/><rect x="70" y="578" width="420" height="140" fill="#002147" stroke="#002147"/></g>
+<g stroke="#66809c" stroke-width="2"><path d="M280 150v55m0 110v35H144v30m136-30h136v30M144 508v35h272v-35m-136 35v35"/><path d="m274 195 6 10 6-10m-148 175 6 10 6-10m260 0 6 10 6-10M274 568l6 10 6-10"/></g>
+<g font-family="Georgia,serif" text-anchor="middle" font-size="29" fill="#002147"><text x="280" y="87">Research question</text><text x="280" y="252">Shared input</text><text x="144" y="425">Classical</text><text x="416" y="425">Quantum / hybrid</text><text x="280" y="625" fill="#fff">Independent test</text></g>
+<g font-family="sans-serif" text-anchor="middle" font-size="21" fill="#55657c"><text x="280" y="122">One useful decision</text><text x="280" y="287">Same split · same budget</text><text x="144" y="465">Tuned baseline</text><text x="416" y="461">Simulator or</text><text x="416" y="488">optional hardware</text><text x="280" y="666" fill="#d9e5f2">Quality &amp; uncertainty</text><text x="280" y="697" fill="#d9e5f2">Total time &amp; resources</text></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#fff" stroke-opacity=".05"/></pattern><radialGradient id="glow"><stop stop-color="#667eea" stop-opacity=".35"/><stop offset="1" stop-color="#102f54" stop-opacity="0"/></radialGradient></defs>
+<path fill="#0b294b" d="M0 0h640v360H0z"/><path fill="url(#grid)" d="M0 0h640v360H0z"/><ellipse cx="335" cy="171" rx="240" ry="170" fill="url(#glow)"/>
+<g stroke="#a6bbd5" stroke-width="2"><path d="M76 126h490M76 180h490M76 234h490" stroke-opacity=".45"/><path d="M216 126v54M328 180v54M436 126v108"/></g>
+<g fill="#102f54" stroke="#9db3ea" stroke-width="2"><rect x="136" y="104" width="44" height="44" rx="4"/><rect x="250" y="158" width="44" height="44" rx="4"/><rect x="350" y="104" width="44" height="44" rx="4"/><rect x="468" y="212" width="44" height="44" rx="4"/></g>
+<g font-family="Georgia,serif" font-size="25" text-anchor="middle" fill="#dee8fa"><text x="158" y="135">H</text><text x="272" y="189">R</text><text x="372" y="135">H</text><text x="490" y="243">R</text></g>
+<g fill="#f3cf4b"><circle cx="216" cy="126" r="6"/><circle cx="328" cy="180" r="6"/><circle cx="436" cy="126" r="6"/></g>
+<g stroke="#f3cf4b" stroke-width="2"><circle cx="216" cy="180" r="13"/><path d="M203 180h26m-13-13v26"/><circle cx="328" cy="234" r="13"/><path d="M315 234h26m-13-13v26"/><circle cx="436" cy="234" r="13"/><path d="M423 234h26m-13-13v26"/></g>
+<g fill="#cad8ee" font-family="monospace" font-size="12"><text x="42" y="130">|0⟩</text><text x="42" y="184">|0⟩</text><text x="42" y="238">|0⟩</text></g>
+<g stroke="#f5e4a6" stroke-width="2"><path d="M540 116q14-14 28 0m-14 11 9-16M540 170q14-14 28 0m-14 11 9-16M540 224q14-14 28 0m-14 11 9-16"/></g>
+<path d="M91 294h111m-7-5 7 5-7 5M438 294h111m-7-5 7 5-7 5" stroke="#5e8bad"/>
+<g fill="#adbed8" font-family="sans-serif" font-size="12" text-anchor="middle" letter-spacing="2"><text x="98" y="67">ENCODE</text><text x="322" y="67">EXPLORE</text><text x="548" y="67">MEASURE</text><text x="320" y="299" fill="#f3cf4b">COMPARE WITH CLASSICAL</text></g>
+</svg>

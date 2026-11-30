@@ -1,4 +1,4 @@
-# Oxford Cancer AI Challenges
+# Oxford Cancer AI Challenges · v3
 
 A static, responsive PI discussion draft. The model is to identify clinical research questions, agree the required samples/assays/data/compute, then invite AI teams once the brief and arrangements are approved.
 
@@ -51,3 +51,11 @@ The site uses original wording and a small community challenge format. Its chang
 All pages remain `noindex` discussion drafts. If hosted, they are publicly reachable, not access-controlled or suitable for confidential data. Organisational permissions, research-proposal descriptions, governance and approved collection/privacy arrangements remain prerequisites for launch. A later OxCODE move is subject to approval. No organisation is represented as a confirmed partner.
 
 The form defaults to local preparation only. Online collection requires explicit enablement plus an approved HTTPS endpoint and privacy notice; those are not configured. Native submit buttons stay disabled without JavaScript so entered values are not accidentally sent in a GET URL. No sample access, assays, credits, funding, prizes or publications are promised. No deployment is included in this local update.
+
+## Version 3
+
+V3 keeps the broad cancer research programme and adds quantum/hybrid computing as theme 07, with three proposed briefs and an optional `quantum.html` guide. The homepage now includes seven illustrated themes, all detailed catalogue themes have visual identifiers, and programme/resources pages include additional diagrams. `v3.css` contains the new presentation layer. Native SVG diagrams are schematic, not experimental results. Two supplied synthetic scientific plots are documented in `assets/research/README.md`.
+
+Quantum-related challenge links prefill a local proposal title. No online collection or hardware access has been enabled. V2 remains separate and unchanged. Build with `python scripts/build_site.py`, check with `python scripts/check_site.py`, then serve the parent folder and open `/v3/`.
+
+Browser verification: with Playwright and Google Chrome installed, serve the parent folder on port 8000 and run `node scripts/browser_check.cjs` from v3. Set `BROWSER_CHANNEL=msedge` to use Edge. The check covers eight pages at desktop/mobile widths, images, overflow, filters, deep links, proposal prefill, local draft preparation and the mobile menu.

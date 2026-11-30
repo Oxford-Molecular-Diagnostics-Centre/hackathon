@@ -3,31 +3,37 @@
     "slug": "index",
     "label": "Overview",
     "title": "A clinical question. The right collaborators.",
-    "description": "A PI discussion draft connecting clinical research questions with samples, assays, compute and AI expertise."
+    "description": "Connect clinical research questions with samples, assays, compute and AI expertise."
   },
   {
     "slug": "programme",
     "label": "Programme",
-    "title": "How the programme could work.",
-    "description": "Phases, formats, participation, intellectual property, publication and governance for a proposed Oxford Cancer AI Challenges programme."
+    "title": "How this programme works.",
+    "description": "Phases, formats, participation, intellectual property, publication and governance for Oxford Cancer AI Challenges."
   },
   {
     "slug": "challenges",
     "label": "Challenges",
     "title": "Choose a problem to develop.",
-    "description": "Illustrative clinical research challenges, with proposed assay-validation additions and an overlap review."
+    "description": "Explore cancer research themes across detection, tissue, treatment, immunity, assays and quantum or hybrid computation."
   },
   {
     "slug": "vaccines",
     "label": "Cancer vaccines",
     "title": "Cancer vaccine epitope prediction.",
-    "description": "A proposed disease-specific neoantigen prioritisation challenge informed by TESLA, IMMREP and T-cell activation benchmarks."
+    "description": "A disease-specific neoantigen prioritisation challenge informed by TESLA, IMMREP and T-cell activation benchmarks."
+  },
+  {
+    "slug": "quantum",
+    "label": "Quantum & hybrid methods",
+    "title": "A different way to compute. The same need for evidence.",
+    "description": "One research theme within Oxford Cancer AI Challenges: explore optimisation, learning and molecular simulation through fair, reproducible comparisons."
   },
   {
     "slug": "resources",
     "label": "Data & partners",
     "title": "Data, samples and compute.",
-    "description": "Candidate datasets, access conditions and possible biological and computing support for research challenges."
+    "description": "Datasets, access conditions and biological and computing support for research challenges."
   },
   {
     "slug": "precedents",

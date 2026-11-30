@@ -21,7 +21,7 @@ class Scan(HTMLParser):
   if tag in ('input','select','textarea') and a.get('type')!='checkbox':self.controls.append(a.get('id'))
 pages={}
 for path in ROOT.glob('*.html'):
- parsed=Scan();parsed.feed(path.read_text());pages[path.name]=parsed
+ parsed=Scan();parsed.feed(path.read_text(encoding="utf-8"));pages[path.name]=parsed
 errors=[]
 for name,page in pages.items():
  if page.h1!=1:errors.append(f'{name}: expected one h1; found {page.h1}')

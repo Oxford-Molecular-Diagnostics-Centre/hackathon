@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" fill="none">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="m0 0 7 3.5L0 7" fill="none" stroke="#66809c"/></marker><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#002147" fill-opacity=".08"/></pattern></defs>
+<rect width="1100" height="330" fill="#f1f5f9"/><rect width="1100" height="330" fill="url(#dots)"/>
+<g stroke="#66809c" stroke-width="2" marker-end="url(#arrow)"><path d="M215 165h55M460 165h33v-65h50M493 165v65h50M746 100h44v65h50M746 230h44v-65"/></g>
+<g stroke="#b8cbdc" fill="#fff"><rect x="30" y="107" width="185" height="116"/><rect x="270" y="107" width="190" height="116"/><rect x="540" y="52" width="206" height="96"/><rect x="540" y="182" width="206" height="96"/><rect x="840" y="78" width="230" height="174" fill="#002147" stroke="#002147"/></g>
+<g fill="#002147" text-anchor="middle" font-family="Georgia,serif" font-size="23"><text x="122" y="159">Research question</text><text x="365" y="159">Shared input</text><text x="643" y="96">Classical baseline</text><text x="643" y="226">Quantum / hybrid</text></g>
+<g fill="#55657c" font-family="sans-serif" font-size="14" text-anchor="middle"><text x="122" y="185">One useful decision</text><text x="365" y="185">Same split · same budget</text><text x="643" y="123">Tuned reference method</text><text x="643" y="253">Simulator or optional hardware</text></g>
+<g fill="#fff" font-family="Georgia,serif" text-anchor="middle" font-size="24"><text x="955" y="124">Independent test</text></g><path d="M873 144h164" stroke="#52708e"/>
+<g fill="#d9e5f2" font-family="sans-serif" font-size="15"><text x="873" y="173">Quality &amp; uncertainty</text><text x="873" y="199">Total time &amp; resources</text></g><circle cx="1030" cy="224" r="5" fill="#f3cf4b"/>
+<g fill="#006ba8" font-family="monospace" font-size="11" letter-spacing="2"><text x="30" y="35">A BENCHMARK PATHWAY</text><text x="30" y="304">QUESTION → COMPARISON → EVIDENCE</text></g>
+</svg>
