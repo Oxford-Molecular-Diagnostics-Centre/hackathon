@@ -3,13 +3,13 @@
     "slug": "index",
     "label": "Overview",
     "title": "A clinical question. The right collaborators.",
-    "description": "Connect clinical research questions with samples, assays, compute and AI expertise."
+    "description": "Focused cancer research challenges for clinical and research teams, AI teams, infrastructure providers and sponsors. Find collaborators through the CRUK Data Interest Groups."
   },
   {
     "slug": "programme",
     "label": "Programme",
     "title": "How this programme works.",
-    "description": "Phases, formats, participation, intellectual property, publication and governance for Oxford Cancer AI Challenges."
+    "description": "Phases, formats, participation, intellectual property, publication and governance for Cancer AI Challenges."
   },
   {
     "slug": "challenges",
@@ -27,7 +27,7 @@
     "slug": "quantum",
     "label": "Quantum & hybrid methods",
     "title": "A different way to compute. The same need for evidence.",
-    "description": "One research theme within Oxford Cancer AI Challenges: explore optimisation, learning and molecular simulation through fair, reproducible comparisons."
+    "description": "One research theme within Cancer AI Challenges: explore optimisation, learning and molecular simulation through fair, reproducible comparisons."
   },
   {
     "slug": "resources",
@@ -43,8 +43,8 @@
   },
   {
     "slug": "propose",
-    "label": "Propose a challenge",
-    "title": "Propose a research challenge.",
-    "description": "Describe a scientific problem without needing a complete dataset, AI method or technical specification."
+    "label": "Take part",
+    "title": "Find your place in the challenge.",
+    "description": "Three routes into Cancer AI Challenges: clinical and research teams, AI teams, and infrastructure providers or sponsors. Choose your expression of interest."
   }
 ]

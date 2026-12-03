@@ -1,0 +1,52 @@
+[
+  {
+    "id": "clinical-teams",
+    "label": "01 / Bring a research question",
+    "title": "Clinical & research teams",
+    "image": "tissue-map",
+    "description": "Turn a question from your clinic or laboratory into a focused challenge. Shape the brief with computational collaborators and define the evidence that makes a result useful.",
+    "benefit": "Your insight sets the direction: a useful shortlist, a better measurement or a reproducible analysis for your next research decision.",
+    "actions": [
+      {
+        "form": "clinical-challenges",
+        "label": "Propose a challenge",
+        "time": "About 5 minutes"
+      }
+    ]
+  },
+  {
+    "id": "ai-teams",
+    "label": "02 / Bring your methods",
+    "title": "AI & data science teams",
+    "image": "molecular-design",
+    "description": "Bring machine learning, bioinformatics, software engineering or quantum expertise to a real cancer research question. Take part as an individual or an existing team.",
+    "benefit": "Work alongside domain experts, test your approach against a clear baseline and build something others can inspect and reuse.",
+    "actions": [
+      {
+        "form": "ai-participation",
+        "label": "Register your interest",
+        "time": "About 4 minutes"
+      }
+    ]
+  },
+  {
+    "id": "supporters",
+    "label": "03 / Enable the work",
+    "title": "Infrastructure providers & sponsors",
+    "image": "assay-validation",
+    "description": "Put compute, data, samples, assays, technical expertise or financial support behind a focused research task. Help teams get from a good question to a useful test.",
+    "benefit": "Match your contribution to a specific research need and discuss technical collaboration, mentoring or support for participation.",
+    "actions": [
+      {
+        "form": "infrastructure-providers",
+        "label": "Offer resources or expertise",
+        "time": "About 4 minutes"
+      },
+      {
+        "form": "sponsors",
+        "label": "Discuss sponsorship",
+        "time": "About 3 minutes"
+      }
+    ]
+  }
+]

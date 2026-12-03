@@ -4,6 +4,18 @@
   "unverified": [],
   "events": [
     {
+      "id": "grand-challenges",
+      "name": "Cancer Grand Challenges",
+      "format": "Global research initiative",
+      "status": "Interdisciplinary teams addressing major cancer research questions.",
+      "requested": "Research challenges spanning major unresolved questions in cancer.",
+      "outputs": "Large collaborative research programmes with multidisciplinary teams.",
+      "overlap": "A reference for ambitious, question-led collaboration across disciplines.",
+      "decision": "Use a smaller community format: one focused task, a short sprint or a bounded competition and a practical research output.",
+      "url": "https://www.cancergrandchallenges.org/",
+      "target": "programme.html#small-challenges"
+    },
+    {
       "id": "assay-a-thon",
       "name": "ImmunOS × Pillar VC Assay-A-Thon",
       "format": "Experimental, engineering and computational hackathon",
