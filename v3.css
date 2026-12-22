@@ -26,7 +26,7 @@
 .hero-float { display: grid; gap: 11px; position: static; width: max-content; max-width: 100%; margin: 20px auto 0; padding: 17px 23px; background: #15385c; border: 1px solid #6e8eac70; box-shadow: 0 12px 30px #00152b33; transform: rotate(-2deg); }
 .hero-float .label { color: #b4cadd; font-size: .58rem; }
 .hero-float>span:last-child { color: white; font-size: .86rem; }.hero-float i { color: var(--yellow); padding-inline: 10px; font-style: normal; }
-.programme-ribbon { background: #fff; }
+.biofair-invite { background: var(--yellow-soft); border-block: 1px solid #e4d48e; } .biofair-invite .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 32px; padding-block: 28px; } .biofair-invite .label { color: var(--amber-ink); } .biofair-invite h2 { font-size: clamp(1.6rem, 2.5vw, 2.1rem); margin: 6px 0 10px; } .biofair-invite p { max-width: 78ch; color: var(--ink); font-size: .98rem; } .biofair-actions { display: grid; justify-items: start; gap: 12px; min-width: 230px; } .biofair-actions .btn { font-size: .92rem; } .biofair-actions .text-link { font-size: .88rem; } @media (max-width: 820px) { .biofair-invite .wrap { grid-template-columns: 1fr; gap: 20px; } .biofair-actions { min-width: 0; } } @media (max-width: 560px) { .biofair-invite .wrap { padding-block: 26px; } .biofair-actions .btn { width: 100%; text-align: center; } } .programme-ribbon { background: #fff; }
 .programme-ribbon a { padding-block: 24px; }.programme-ribbon b { font-size: .92rem; }.programme-ribbon small { font-size: .78rem; }
 .programme-ribbon a>span:first-child { color: #006ba8; }
 .theme-atlas { background: #f4f5f1; }
